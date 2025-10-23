@@ -1,0 +1,114 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/empleados.c
+stdio.h
+-
+string.h
+-
+ctype.h
+-
+stdlib.h
+-
+funciones_utiles.h
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/funciones_utiles.h
+regex.h
+-
+stdbool.h
+-
+
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/funciones_utiles.c
+stdio.h
+-
+stdlib.h
+-
+string.h
+-
+funciones_utiles.h
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/funciones_utiles.h
+ctype.h
+-
+time.h
+-
+
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/funciones_utiles.h
+
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/login.c
+stdio.h
+-
+string.h
+-
+funciones_utiles.h
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/funciones_utiles.h
+
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/login_append.c
+stdio.h
+-
+string.h
+-
+
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/main.c
+stdio.h
+-
+sys/stat.h
+-
+errno.h
+-
+direct.h
+-
+io.h
+-
+funciones_utiles.h
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/funciones_utiles.h
+
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/menu.c
+stdio.h
+-
+stdlib.h
+-
+funciones_utiles.h
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/funciones_utiles.h
+
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/nominas.c
+stdio.h
+-
+funciones_utiles.h
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/funciones_utiles.h
+string.h
+-
+stdlib.h
+-
+unistd.h
+-
+
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/proyectos.c
+stdio.h
+-
+stdlib.h
+-
+string.h
+-
+funciones_utiles.h
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/funciones_utiles.h
+
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/reportes.c
+stdio.h
+-
+string.h
+-
+time.h
+-
+limits.h
+-
+stdlib.h
+-
+unistd.h
+-
+funciones_utiles.h
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/funciones_utiles.h
+

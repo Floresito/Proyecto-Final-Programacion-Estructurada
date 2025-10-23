@@ -1,0 +1,3 @@
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/build/CMakeFiles/pia.dir
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/build/CMakeFiles/edit_cache.dir
+D:/Tareas/LCC/Semestre 3/progra/pia (1)/build/CMakeFiles/rebuild_cache.dir
